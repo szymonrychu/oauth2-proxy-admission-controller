@@ -63,3 +63,10 @@ variable "kubernetes_secret_namespace" {
   type        = string
   nullable    = true
 }
+
+variable "post_logout_redirect_uris" {
+  description = "Valid post-logout redirect URIs of the OIDC client (for RP-initiated logout)"
+  default     = []
+  type        = list(string)
+  nullable    = false
+}

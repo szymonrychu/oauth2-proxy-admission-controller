@@ -23,6 +23,7 @@ resource "keycloak_openid_client" "this" {
   valid_redirect_uris = [
     local.valid_redirect_url
   ]
+  valid_post_logout_redirect_uris = var.post_logout_redirect_uris
 }
 
 resource "keycloak_openid_audience_protocol_mapper" "this" {
